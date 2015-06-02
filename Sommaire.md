@@ -1,5 +1,3 @@
-# Sommaire
-
 * Matériel et composants - Listing des éléments utilisés
 * Arduino & GRBL - Installer GRBL sur un shield Arduino
 * L'antre de la bête - Ouverture de la machine et découverte des composants
