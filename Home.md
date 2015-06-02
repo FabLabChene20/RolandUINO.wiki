@@ -1,5 +1,4 @@
-## RolandUINO
-**_Remise en service et hacking d'une CNC 'Roland Modela MDX-15'_**
+## RolandUINO ### **_Remise en service et hacking d'une CNC 'Roland Modela MDX-15'_**
 
 Nous avons le projet de construire, ou plutôt d'assembler, une CNC (Fraiseuse à commande numérique) au FabLab.
 
