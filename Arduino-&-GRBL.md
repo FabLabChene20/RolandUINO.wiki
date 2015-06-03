@@ -1,10 +1,11 @@
 **GRBL** est la solution de pilotage de CNC que nous avons décidé d'utiliser.
-Ce firmware écrit en C dispose d'une implémentation assez complète de commandes G-Code et propose des paramètres de configuration intéressant pour contrôler les pins de notre shield CNC. De plus il s'intègre parfaitement à l'environnement Arduino ;)
+Ce firmware écrit en C pour un circuit Arduino Uno dispose d'une implémentation assez complète de commandes G-Code et propose des paramètres de configuration intéressant pour contrôler les pins d'autres circuits que l'Arduino Uno.
 
 GRBL est disponible en [téléchargement sur Github](https://github.com/grbl/grbl) et accompagné de [sa documentation](https://github.com/grbl/grbl/wiki).
 Au jour de l'écriture de ce wiki, la version utilisée est la **0.9i**.
 
 **TODO compléter tuto flash + chargement GRBL sur arduino**
+Sur Github, on trouve désormais la librairie grbl qui permet d'installer facilement le firmware à partir de l'IDE. Il suffit de placer le répertoire **grbl** du git dans le sous répertoire libraries de votre répertoire "carnet de croquis" (paramétré dans les préférences de votre IDE).
 
 On peut alors utiliser le moniteur série de l'IDE Arduino avec un baud de 115200.
 Si l'installation et la connexion au port COM sont OK, il affiche le message :
