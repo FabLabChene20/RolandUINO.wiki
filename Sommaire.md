@@ -1,4 +1,4 @@
-* **Matériel et composants** - _Listing des éléments utilisés_
+* **[Matériel et composants](https://github.com/FabLabChene20/RolandUINO/wiki/Mat%C3%A9riel-et-composants)** - _Listing des éléments utilisés_
 * **Arduino & GRBL** - _Installer GRBL sur un shield Arduino_
 * **L'antre de la bête** - _Ouverture de la machine et découverte des composants_
 * **Accès aux moteurs** - _Accéder aux moteurs de la CNC et les relier à la carte_
