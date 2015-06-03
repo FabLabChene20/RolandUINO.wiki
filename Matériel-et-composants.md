@@ -12,10 +12,13 @@ Nous avons parallèlement prospecté pour un circuit à installer sur un Arduino
 Nous en avons trouvé une de belle facture (CNC Shield V3.03), et l'avons commandée
 S'ajoutent des drivers (Pololu A4988) avec leurs radiateurs chez Boxtec.
 Ainsi que différents composants:
-Les switchs de fin de course  x 3
-Les connecteurs JST 6 fiches mâles (similaires à ceux utilisés sur les moteurs pas-à-pas de la Gigabot) x 3
-Un connecteur baril femelle à combiner sur le shield pour le brancher facilement avec l'alimentation d'origine >x 1
-Puis bien sûr quelques câbles/jumpers et de l'étain pour relier tout ce joli monde à notre shield ;)
+
+* Les switchs de fin de course  x 3
+* Les connecteurs JST 6 fiches mâles (similaires à ceux utilisés sur les moteurs pas-à-pas de la Gigabot) x 3
+* Un connecteur baril femelle à combiner sur le shield pour le brancher facilement avec l'alimentation d'origine >x 1
+* Puis bien sûr quelques câbles/jumpers et de l'étain pour relier tout ce joli monde à notre shield ;)
+
 
 ![Shield](https://github.com/FabLabChene20/fablabchene20.github.io/raw/master/images/RolandUINO/shield.png)
+
 _L'Arduino Uno est son CNC Shield_
