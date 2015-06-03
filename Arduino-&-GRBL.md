@@ -5,6 +5,7 @@ GRBL est disponible en [téléchargement sur Github](https://github.com/grbl/grb
 Au jour de l'écriture de ce wiki, la version utilisée est la **0.9i**.
 
 **TODO compléter tuto flash + chargement GRBL sur arduino**
+
 Sur Github, on trouve désormais la librairie grbl qui permet d'installer facilement le firmware à partir de l'IDE. Il suffit de placer le répertoire **grbl** du git dans le sous répertoire libraries de votre répertoire "carnet de croquis" (paramétré dans les préférences de votre IDE).
 
 On peut alors utiliser le moniteur série de l'IDE Arduino avec un baud de 115200.
