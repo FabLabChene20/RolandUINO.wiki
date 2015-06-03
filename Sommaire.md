@@ -1,6 +1,6 @@
 * **[Matériel et composants](https://github.com/FabLabChene20/RolandUINO/wiki/Mat%C3%A9riel-et-composants)** - _Listing des éléments utilisés_
-* **Arduino & GRBL** - _Installer GRBL sur un shield Arduino_
-* **L'antre de la bête** - _Ouverture de la machine et découverte des composants_
+* **[Arduino & GRBL](https://github.com/FabLabChene20/RolandUINO/wiki/Arduino-&-GRBL)** - _Installer GRBL sur un shield Arduino_
+* **[L'antre de la bête](https://github.com/FabLabChene20/RolandUINO/wiki/L'antre-de-la-b%C3%AAte)** - _Ouverture de la machine et découverte des composants_
 * **Accès aux moteurs** - _Accéder aux moteurs de la CNC et les relier à la carte_
 * **Essai des moteurs pas-à-pas** - _Contrôler les moteurs avec GRBL_
 * **Un variateur de vitesse pour la fraise** - _Un petit circuit..._
