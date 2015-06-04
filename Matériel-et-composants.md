@@ -1,4 +1,4 @@
-Oli a fait les démarches pour avoir une proposition du constructeur pour un changement de carte et le prix proposé : 500CHF nous a dissuadés d'aller plus en avant.
+Olivier a fait les démarches pour avoir une proposition du constructeur pour un changement de carte et le prix proposé : 500CHF nous a dissuadés d'aller plus en avant.
 Christian a repéré un transistor susceptible de provoquer la panne, nous l'avons identifié avec Paul-André et en avons reçu un petit stock de Chine.
 
 ![Transistor](https://github.com/FabLabChene20/fablabchene20.github.io/raw/master/images/RolandUINO/transistor.png)    
