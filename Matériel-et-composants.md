@@ -1,7 +1,7 @@
 Oli a fait les démarches pour avoir une proposition du constructeur pour un changement de carte et le prix proposé : 500CHF nous a dissuadés d'aller plus en avant.
 Christian a repéré un transistor susceptible de provoquer la panne, nous l'avons identifié avec Paul-André et en avons reçu un petit stock de Chine.
 
-![Transistor](https://github.com/FabLabChene20/fablabchene20.github.io/raw/master/images/RolandUINO/transistor.png)
+![Transistor](https://github.com/FabLabChene20/fablabchene20.github.io/raw/master/images/RolandUINO/transistor.png)    
 _Le composant supposé défectueux sur la carte d'origine_
 
 Nous l'avons remplacé pour voir si le miracle se produisait, mais rien de tel, aucun voyant ne s'allume à la mise sous tension... Sans le schéma de cette carte tout espoir de réparation est bien vain..
@@ -18,5 +18,5 @@ Ainsi que différents composants:
 * Puis bien sûr quelques câbles/jumpers et de l'étain pour relier tout ce joli monde à notre shield ;)
 
 
-![Shield](https://github.com/FabLabChene20/fablabchene20.github.io/raw/master/images/RolandUINO/shield.png)
+![Shield](https://github.com/FabLabChene20/fablabchene20.github.io/raw/master/images/RolandUINO/shield.png)    
 _L'Arduino Uno est son CNC Shield_
