@@ -7,4 +7,4 @@
 * **Les fins de course** - _Mise en place de butées pour les chariots_
 * **Le 'Homing'** - _Utiliser les points de références pour calibrer la machine_
 * **Vers le fraisage et au delà !** - _Le pilotage de la CNC_
-* **Références et liens utiles** - _Liens externes de travaux et références autour du projet_
+* **[Références et liens utiles](https://github.com/FabLabChene20/RolandUINO/wiki/R%C3%A9f%C3%A9rences-et-liens-utiles)** - _Liens externes de travaux et références autour du projet_
