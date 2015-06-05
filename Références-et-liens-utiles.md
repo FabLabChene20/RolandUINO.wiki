@@ -23,6 +23,7 @@ _Une panoplie de petits utilitaires permettant de contrôler simplement une CNC 
 - [[GRBL Controller|http://zapmaker.org/projects/grbl-controller-3-0/]]. Qui a dit que la JVM est lente ?! :) Il s'agit ici d'un outil similaire au précédent, codé cette fois en C++ avec Qt pour l'interface graphique.
 - [[ReplicatorG|http://replicat.org/]] peut aussi convenir pour communiquer avec notre CNC.
 - Une [[extension Chrome|https://chrome.google.com/webstore/detail/gcode-sender/ngncibnakmabjlfpadjagnbdjbhoelom]] existe même !  
+
 _Côté dessin..._
 - [[Inkscape|https://inkscape.org/fr/]] propose nativement un module pour générer les commandes d'un tracé voulu (Linux : Extensions > Chemin vers G-code... Windows : Extensions > Programmation de commande numérique > Chemin vers G-code...)
 - Un [[article|http://www.equinoxefr.org/post/2012/01/21/flux-de-creation-de-fichiers-gcode-avec-des-outils-libres/]] listant plusieurs autres solutions libres pour générer du G-Code
