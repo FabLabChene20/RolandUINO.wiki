@@ -37,3 +37,7 @@ Résultat de la commande $$
     ok
 * Résultat de la commande ?
 
+    <Idle,MPos:-199.000,-149.000,-61.400,WPos:0.000,0.000,0.000>
+    ok
+
+
