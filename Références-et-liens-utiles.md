@@ -26,4 +26,7 @@ _Une panoplie de petits utilitaires permettant de contrôler simplement une CNC 
 
 _Côté dessin..._
 - [[Inkscape|https://inkscape.org/fr/]] propose nativement un module pour générer les commandes d'un tracé voulu (Linux : Extensions > Chemin vers G-code... Windows : Extensions > Programmation de commande numérique > Chemin vers G-code...)
-- Un [[article|http://www.equinoxefr.org/post/2012/01/21/flux-de-creation-de-fichiers-gcode-avec-des-outils-libres/]] listant plusieurs autres solutions libres pour générer du G-Code
+- Un [[article|http://www.equinoxefr.org/post/2012/01/21/flux-de-creation-de-fichiers-gcode-avec-des-outils-libres/]] listant plusieurs autres solutions libres pour générer du G-Code  
+
+## **Articles en relation**  
+- Un premier [[post d'introduction|http://www.fablab-chene20.ch/news/vers-la-construction-dune-cnc/]] au projet sur le blog de notre FabLab 
