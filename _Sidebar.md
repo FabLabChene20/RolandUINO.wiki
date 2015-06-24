@@ -4,7 +4,7 @@
 * [Arduino & GRBL](https://github.com/FabLabChene20/RolandUINO/wiki/Arduino-&-GRBL)
 * [L'antre de la bête](https://github.com/FabLabChene20/RolandUINO/wiki/L'antre-de-la-b%C3%AAte)
 * [Accès aux moteurs](https://github.com/FabLabChene20/RolandUINO/wiki/Acc%C3%A8s-aux-moteurs)
-* [Homing](https://github.com/FabLabChene20/RolandUINO/wiki/Homing)
+* [Le 'Homing'](https://github.com/FabLabChene20/RolandUINO/wiki/Homing)
 * [Configuration](https://github.com/FabLabChene20/RolandUINO/wiki/Configuration)
 * [Commande Broche](https://github.com/FabLabChene20/RolandUINO/wiki/Broche)
 * [Le Plateau Martyr](https://github.com/FabLabChene20/RolandUINO/wiki/Le-plateau-martyr)
