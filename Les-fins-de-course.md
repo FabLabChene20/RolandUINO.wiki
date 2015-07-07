@@ -1,0 +1,2 @@
+En démontant la Modela nous n'avons trouvé aucun élément susceptible de détecter les fins de courses des chariots.  
+Notre shield ayant des entrées prévues à cet effet, nous voulions pouvoir les implémenter... cela nous permettant d'une part de prévoir les dégâts sur un moteur tournant encore alors que son chariot est bloqué, mais aussi d'avoir des points d'origine permettant de mettre en place un système de 'Homing' pour la configuration d'un fraisage.
