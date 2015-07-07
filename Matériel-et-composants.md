@@ -8,8 +8,8 @@ Nous l'avons remplacé pour voir si le miracle se produisait, mais rien de tel, 
 
 Nous avons parallèlement prospecté pour un circuit à installer sur un Arduino Uno. 
 
-Nous en avons trouvé une de belle facture (CNC Shield V3.03), et l'avons commandée
-S'ajoutent des drivers (Pololu A4988) avec leurs radiateurs chez Boxtec.
+Nous en avons trouvé une de belle facture (CNC Shield V3.03), et l'avons commandée.  
+S'ajoutent des drivers (Pololu A4988) avec leurs radiateurs chez Boxtec.  
 Ainsi que différents composants:    
 * Les switchs de fin de course  x 3
 * Les connecteurs JST 6 fiches mâles (similaires à ceux utilisés sur les moteurs pas-à-pas de la Gigabot) x 3
