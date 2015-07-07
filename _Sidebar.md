@@ -5,8 +5,10 @@
 * [Arduino & GRBL](https://github.com/FabLabChene20/RolandUINO/wiki/Arduino-&-GRBL)
 * [L'antre de la bête](https://github.com/FabLabChene20/RolandUINO/wiki/L'antre-de-la-b%C3%AAte)
 * [Accès aux moteurs](https://github.com/FabLabChene20/RolandUINO/wiki/Acc%C3%A8s-aux-moteurs)
+* [Commande Broche](https://github.com/FabLabChene20/RolandUINO/wiki/Broche)
+* [Les fins de course](https://github.com/FabLabChene20/RolandUINO/wiki/Les-fins-de-course)
 * [Le 'Homing'](https://github.com/FabLabChene20/RolandUINO/wiki/Homing)
 * [Configuration finale et essais](https://github.com/FabLabChene20/RolandUINO/wiki/Configuration)
-* [Commande Broche](https://github.com/FabLabChene20/RolandUINO/wiki/Broche)
 * [Le plateau martyr](https://github.com/FabLabChene20/RolandUINO/wiki/Le-plateau-martyr)
+* Vers le fraisage et au delà !
 * [Références et liens utiles](https://github.com/FabLabChene20/RolandUINO/wiki/R%C3%A9f%C3%A9rences-et-liens-utiles)
