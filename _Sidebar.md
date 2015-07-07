@@ -6,7 +6,7 @@
 * [L'antre de la bête](https://github.com/FabLabChene20/RolandUINO/wiki/L'antre-de-la-b%C3%AAte)
 * [Accès aux moteurs](https://github.com/FabLabChene20/RolandUINO/wiki/Acc%C3%A8s-aux-moteurs)
 * [Le 'Homing'](https://github.com/FabLabChene20/RolandUINO/wiki/Homing)
-* [Configuration](https://github.com/FabLabChene20/RolandUINO/wiki/Configuration)
+* [Configuration finale et essais](https://github.com/FabLabChene20/RolandUINO/wiki/Configuration)
 * [Commande Broche](https://github.com/FabLabChene20/RolandUINO/wiki/Broche)
 * [Le plateau martyr](https://github.com/FabLabChene20/RolandUINO/wiki/Le-plateau-martyr)
 * [Références et liens utiles](https://github.com/FabLabChene20/RolandUINO/wiki/R%C3%A9f%C3%A9rences-et-liens-utiles)
