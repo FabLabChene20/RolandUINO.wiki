@@ -16,6 +16,8 @@ Les modèles du plateau sont disponibles ici.
 
 Nous voici donc avec un joli martyr comportant une grille de 56 trous (6x10-4 pour les extrémités) de fixations prêts à accueillir un bloc de matière :)  
 Ne reste plus qu'à le glisser dans le cadre existant, en butté contre les deux tétons cylindriques du fond, et à le visser avec les deux éléments de base sur l'avant.   
+
 ![Martyr Installation](https://github.com/FabLabChene20/fablabchene20.github.io/raw/master/images/RolandUINO/martyr_installation.png)  
 _Le martyr installé sur la CNC_   
-Le plateau étant pour le moment assez correct, nous n'avons pas réalisé de surfaçage.
+
+Le plateau étant pour le moment assez correct, nous n'avons pas réalisé de surfaçage...
