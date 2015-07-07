@@ -3,7 +3,7 @@
 
 ![RolandUINO](https://github.com/FabLabChene20/fablabchene20.github.io/blob/master/images/RolandUINO/rolanduino.png "Image RolandUINO")
 
-Nous avons le projet de construire, ou plutôt d'assembler, une CNC (Fraiseuse à commande numérique) au FabLab.
+Nous avons le projet de construire, ou plutôt d'assembler, une [CNC](https://fr.wikipedia.org/wiki/Machine-outil_%C3%A0_commande_num%C3%A9rique) (Fraiseuse à commande numérique) au FabLab.
 
 Pour commencer nous nous sommes mis en tête de réparer la Roland Modela MDX-20 héritée à la création du Fablab, mais en panne...
 
