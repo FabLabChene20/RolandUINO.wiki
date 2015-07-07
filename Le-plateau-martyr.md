@@ -1,5 +1,5 @@
 ![Martyr](https://github.com/FabLabChene20/fablabchene20.github.io/raw/master/images/RolandUINO/martyr.png)  
-Pour installer le martyr, nous avons décidé de prendre appui dans le support métallique de base.  
+Pour installer le martyr, nous avons décidé de prendre appui sur le support métallique de base.  
 Concernant sa réalisation, nous avons donc dessiné un ensemble de deux pièces :  
 - La première en [PLA](https://fr.wikipedia.org/wiki/Acide_polylactique) à l'imprimante 3D (FDM).  
 ![Martyr PLA](https://github.com/FabLabChene20/fablabchene20.github.io/raw/master/images/RolandUINO/martyr_top_bottom.png)  
