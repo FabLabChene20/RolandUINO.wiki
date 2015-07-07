@@ -3,7 +3,7 @@
 * **[L'antre de la bête](https://github.com/FabLabChene20/RolandUINO/wiki/L'antre-de-la-b%C3%AAte)** - _Ouverture de la machine et découverte des composants_
 * **[Accès aux moteurs](https://github.com/FabLabChene20/RolandUINO/wiki/Acc%C3%A8s-aux-moteurs)** - _Accéder aux moteurs de la CNC et les relier à la carte_
 * **Essai des moteurs pas-à-pas** - _Contrôler les moteurs avec GRBL_
-* **Un variateur de vitesse pour la fraise** - _Un petit circuit..._
+* **[Un variateur de vitesse pour la fraise](https://github.com/FabLabChene20/RolandUINO/wiki/Broche)** - _Un petit circuit..._
 * **Les fins de course** - _Mise en place de butées pour les chariots_
 * **[Le 'Homing'](https://github.com/FabLabChene20/RolandUINO/wiki/Homing)** - _Utiliser les points de références pour calibrer la machine_
 * **[Le plateau martyr](https://github.com/FabLabChene20/RolandUINO/wiki/Le-plateau-martyr)** - _Confection du support de fixation_
