@@ -8,7 +8,7 @@
 * [Commande Broche](https://github.com/FabLabChene20/RolandUINO/wiki/Commande-broche)
 * [Les fins de course](https://github.com/FabLabChene20/RolandUINO/wiki/Les-fins-de-course)
 * [Le 'Homing'](https://github.com/FabLabChene20/RolandUINO/wiki/Le-'Homing')
-* [Configuration finale et essais](https://github.com/FabLabChene20/RolandUINO/wiki/Configuration)
+* [Configuration finale et essais](https://github.com/FabLabChene20/RolandUINO/wiki/Configuration-finale-et-essais)
 * [Le plateau martyr](https://github.com/FabLabChene20/RolandUINO/wiki/Le-plateau-martyr)
 * [Vers le fraisage et au delà !](https://github.com/FabLabChene20/RolandUINO/wiki/Vers-le-fraisage-et-au-del%C3%A0-!)
 * [Références et liens utiles](https://github.com/FabLabChene20/RolandUINO/wiki/R%C3%A9f%C3%A9rences-et-liens-utiles)
